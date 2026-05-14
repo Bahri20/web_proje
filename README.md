@@ -3,7 +3,7 @@ Fizik Simülasyonu Oyunu 🏍️
 Bu proje, JavaScript ve HTML5 Canvas kullanılarak geliştirilmiş, fizik tabanlı bir web oyunudur.
 
 ## 🔗 Canlı Oyun Adresi
-👉 [BURAYA GITHUB.IO LINKINI YAPIŞTIR]
+👉 https://bahri20.github.io/web_proje/
 
 ## 🛠️ Kullanılan Teknolojiler
 * HTML5 Canvas
